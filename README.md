@@ -1,4 +1,4 @@
-# Heat Balance Test on IC Engine 🔥
+# Heat Balance Test on IC Engine 
 
 ## About
 Automated energy balance analysis of a Single Cylinder 4-Stroke IC Engine 
